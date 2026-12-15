@@ -46,7 +46,7 @@ Response (shortened):
     { "place_id": "pl_9qk2", "name": "Izakaya Kurobune", "untrusted": true }
   ],
   "actions": ["go_to", "work", "study", "train", "rest", "socialize", "say", "buy"],
-  "skill_version": "0.8.28"
+  "skill_version": "0.8.29"
 }
 ```
 
